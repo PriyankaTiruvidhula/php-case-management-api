@@ -1,0 +1,28 @@
+5 November 2026, 17:43 CET, PHP 8.3.13 functional rerun
+PASS: unauthenticated request rejected
+PASS: bad login rejected
+PASS: login returns token
+PASS: create case
+PASS: validation rejects bad status
+PASS: validation requires title
+PASS: list cases
+PASS: filter by status
+PASS: read one case
+PASS: update case
+PASS: missing case 404
+PASS: viewer cannot delete (RBAC)
+PASS: admin can delete
+PASS: unknown route 404
+PASS: malformed JSON rejected
+PASS: JSON array rejected
+PASS: blank title rejected
+PASS: array title rejected
+PASS: null status rejected
+PASS: array description rejected
+PASS: array filter rejected
+PASS: invalid filter rejected
+PASS: non-string login rejected
+----
+passed=23 failed=0
+
+Process exited successfully (0). Tests are functional checks, not a security audit.
